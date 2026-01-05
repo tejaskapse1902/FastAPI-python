@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Nikhil Galave",
+        "position": "AI Developer",
+        "salary": 65000.0,
+        "designation": "Software Developer",
+        "programming_language": "Python",
+        "experience_years": 3,
+        "role": "developer"
+    },
+    {
+        "name": "Tejas Kapse",
+        "position": "HR Manager",
+        "salary": 50000.0,
+        "designation": "HR",
+        "role": "employee"
+    },
+    {
+        "name": "Rakshak Patre",
+        "position": "Full Stack Dev",
+        "salary": 150000.0,
+        "designation": "Web Devloper",
+        "programming_language": "React",
+        "experience_years": 2,
+        "role": "developer"
+    }
+]
